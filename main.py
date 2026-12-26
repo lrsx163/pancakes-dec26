@@ -1,5 +1,7 @@
 import os
 
+# One-line pancake recipe for the make.fun bounty; the entry text below is
+# written verbatim to entry.txt and stays inside the 200-character gate.
 ENTRY = (
     "Whisk 1c flour,1Tbsp sugar,2tsp baking powder,½tsp salt,¾c buttermilk,"
     "1 yolk,2Tbsp brown butter; rest 10min, fold in its beaten white, "
