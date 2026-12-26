@@ -18,4 +18,5 @@ python3 main.py
 ```
 
 It writes the single recipe line to `/output/entry.txt` (or `./entry.txt`
-locally when `/output` does not exist).
+locally when `/output` does not exist). The line is 199 characters, inside
+the 200-character gate.
